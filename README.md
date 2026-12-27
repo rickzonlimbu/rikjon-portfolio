@@ -1,36 +1,11 @@
-# Rikjon Nembang — Portfolio
+# Rikjon Nembang, portfolio
 
-A responsive static portfolio built with HTML, CSS and JavaScript.
+A static site in HTML, CSS and JavaScript. No build step and no libraries.
 
-## Project structure
+- `index.html`: all content
+- `css/style.css`: colours (at the top, in `:root`), type and layout
+- `js/script.js`: hero canvas, theme, menu, scroll effects, interactive demos, reel playback, copy email
+- `assets/work`: project images, `assets/reels`: the reel, `assets/company-logos`, `assets/tools`: tool icons, `assets/fonts`
 
-```text
-.
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── assets/
-│   ├── client-projects/
-│   ├── company-logos/
-│   └── toolkit-logos/
-├── vercel.json
-└── README.md
-```
-
-## Preview locally
-
-From this directory, run:
-
-```sh
-python3 -m http.server 8000
-```
-
-Then open `http://localhost:8000`. Internet access is needed for Google Fonts, Lucide icons and Instagram embeds.
-
-## Deploy
-
-Push this folder to GitHub and import the repository into Vercel as a static site. No build command is required; use the repository root as the output directory. `vercel.json` rewrites the clean section paths (such as `/experience`) to `index.html`.
-
-Before publishing, confirm the listed role dates, replace the LinkedIn placeholder with the correct profile URL, and verify that project descriptions and tools reflect current work.
+Preview: `python3 -m http.server 8000`, then open http://localhost:8000.
+Deploy: push to GitHub; Vercel serves the folder. `vercel.json` maps old addresses such as `/experience` to the page.
